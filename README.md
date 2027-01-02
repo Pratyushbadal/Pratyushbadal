@@ -17,16 +17,19 @@
 
 ```yaml
 name:       Pratyush Badal
-role:       Backend / Full-Stack Developer
+role:       .NET / Backend Developer
 location:   Kathmandu, Nepal
 
-current:    .NET Developer Intern @ Swift Technology
-            → IT Access Management System | ASP.NET Core MVC, Razor, SQL Server
+current:    .NET Developer Intern @ Uranus Tech Nepal (On-site)
+            → Nov 2026 – Present | C#, ASP.NET (details under NDA)
 
-previous:   Software Developer Intern @ Nvolve Pvt. Ltd
-            → Django REST, PostgreSQL, Docker, Celery, RabbitMQ
+previous:
+  - .NET Developer Intern @ Swift Technology (Jun 2026 – Sep 2026)
+    → IT Access & Runbook Systems | ASP.NET Core MVC, Razor, SQL Server
+  - Software Developer Intern @ Nvolve Pvt. Ltd (Aug 2025 – Nov 2025)
+    → Django REST, PostgreSQL, Docker, Celery, RabbitMQ
 
-degree:     BSc (Hons) Computing
+degree:     BSc (Hons) Computing — First Class Honours (Dec 2026)
             → Islington College / London Metropolitan University
 
 certs:
@@ -36,7 +39,7 @@ certs:
   - Islington Hackathon 2025 — Participant
 
 contact:    info@pratyushbadal.com.np
-available:  true
+status:     Working @ Uranus Tech Nepal
 ```
 
 ---
